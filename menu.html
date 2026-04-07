@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Le Cintra Gourmet Restaurant</title>
+    <meta name="description"
+        content="Explore the full gourmet menu at Le Cintra. From traditional specialties to modern signatures.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/jpeg" href="logo.jpg">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="container">
+            <a href="index.html" class="logo">
+
+                <span>Le Cintra</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="index.html#reserve">Reservations</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <div class="nav-social">
+                <a href="https://www.facebook.com/people/Le-Cintra/100057411109811/" target="_blank"
+                    rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/le_cintra_restaurant/" target="_blank" rel="noopener noreferrer"><i
+                        class="fab fa-instagram"></i></a>
+            </div>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Menu Header -->
+    <section class="hero-small"
+        style="height: 40vh; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover; display: flex; align-items: center; justify-content: center; color: var(--white); text-align: center; padding-top: 80px;">
+        <div class="container">
+            <h1 class="fade-in" style="font-size: 3.5rem;">The <span
+                    style="color: var(--primary-color); font-style: italic;">Menu</span></h1>
+            <p class="fade-in delay-1" style="max-width: 600px; margin: 1rem auto;">A curated selection of the finest
+                Mediterranean and Algerian flavors.</p>
+        </div>
+    </section>
+
+    <!-- Full Menu Section -->
+    <section class="section-padding">
+        <div class="container">
+
+            <!-- Starters -->
+            <div class="menu-category" style="margin-bottom: 5rem;">
+                <div class="section-header">
+                    <span class="subtitle">Elegance to Start</span>
+                    <h2>Starters</h2>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item reveal">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                alt="Market Citrus Salad">
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Market Citrus Salad</h3>
+                            <p>Organic greens, blood orange, goat cheese, candied walnuts, citrus vinaigrette.</p>
+                            <span class="price">1500 DA</span>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                alt="Crispy Calamari">
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Crispy Calamari</h3>
+                            <p>Golden fried calamari rings served with house-made spicy harissa aioli.</p>
+                            <span class="price">1800 DA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Signature Mains -->
+            <div class="menu-category" style="margin-bottom: 5rem;">
+                <div class="section-header">
+                    <span class="subtitle">Chef's Selection</span>
+                    <h2>Signature Mains</h2>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item reveal">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                alt="Prime Wagyu Ribeye">
+
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Prime Wagyu Ribeye</h3>
+                            <p>Grain-fed wagyu, roasted garlic bulb, rosemary butter, truffle fries.</p>
+                            <span class="price">3800 DA</span>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1551248429-40975aa4de74?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                alt="Lobster Risotto">
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Truffle Lobster Risotto</h3>
+                            <p>Arborio rice, fresh Atlantic lobster, black truffle shavings, gold leaf.</p>
+                            <span class="price">4500 DA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Traditional Specialties -->
+            <div class="menu-category" style="margin-bottom: 5rem;">
+                <div class="section-header">
+                    <span class="subtitle">Heritage Flavors</span>
+                    <h2>Traditional Specialties</h2>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item reveal">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1541518763669-27fef04b14ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                alt="Algerian Couscous">
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Gourmet Algerian Couscous</h3>
+                            <p>Slow-roasted lamb, seven-vegetable medley, saffron-scented luxury broth.</p>
+                            <span class="price">2800 DA</span>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                alt="Grilled Branzino">
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Mediterranean Branzino</h3>
+                            <p>Herb-infused sea bass, lemon-caper butter, roasted seasonal vegetables.</p>
+                            <span class="price">3200 DA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div class="menu-category">
+                <div class="section-header">
+                    <span class="subtitle">The Grand Finale</span>
+                    <h2>Desserts</h2>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item reveal">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                alt="Date Tart">
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Date & Walnut Tart</h3>
+                            <p>Local organic dates, caramelized walnuts, vanilla bean gelato.</p>
+                            <span class="price">1400 DA</span>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1541783245831-57d6fb0926d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                alt="Saffron Panna Cotta">
+
+                        </div>
+                        <div class="menu-item-info">
+                            <h3>Saffron Panna Cotta</h3>
+                            <p>Silky cream infused with premium saffron, honey drizzle, pistachios.</p>
+                            <span class="price">1200 DA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Le Cintra Gourmet Restaurant. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/people/Le-Cintra/100057411109811/" target="_blank"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/le_cintra_restaurant/" target="_blank"><i
+                            class="fab fa-instagram"></i></a>
+
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

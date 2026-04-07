@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Cintra | Gourmet Restaurant & Reservations</title>
+    <meta name="description" content="Experience the finest gourmet dining at Le Cintra. Reserve your table today.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/jpeg" href="logo.jpg">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+
+                <span>Le Cintra</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="#reserve">Reservations</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-social">
+                <a href="https://www.facebook.com/people/Le-Cintra/100057411109811/" target="_blank"
+                    rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/le_cintra_restaurant/" target="_blank" rel="noopener noreferrer"><i
+                        class="fab fa-instagram"></i></a>
+            </div>
+            <div class="nav-cta">
+                <div id="server-status" class="server-status">
+                    <span class="status-dot"></span>
+                    <span class="status-text">Checking server...</span>
+                </div>
+                <a href="#reserve" class="btn btn-primary">Book Table</a>
+            </div>
+            <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+            <h1 class="fade-in">Experience Gourmet <br><span>Excellence</span></h1>
+            <p class="fade-in delay-1">Where refined taste meets artistic culinary creation. A symphony of flavors in
+                every bite.</p>
+            <div class="hero-btns fade-in delay-2">
+                <a href="#reserve" class="btn btn-luxury">Reserve a Table</a>
+                <a href="menu.html" class="btn btn-outline">Explore Menu</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal">
+                    <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Restaurant Interior">
+                </div>
+                <div class="about-text reveal">
+                    <span class="subtitle">Our Story</span>
+                    <h2>A Legacy of Fine Dining</h2>
+                    <p>Founded with a passion for exceptional ingredients and innovative techniques, Le Cintra has been
+                        redefined the gourmet experience. Our chefs source only the finest local and international
+                        produce to create unforgettable culinary journeys.</p>
+                    <p>Every plate is a canvas, every meal an event. We invite you to join us in our pursuit of
+                        perfection.</p>
+                    <a href="#" class="btn btn-text">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Preview Section -->
+    <section id="menu" class="menu section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="subtitle">Seasonal Highlights</span>
+                <h2>Chef's Recommendations</h2>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-item reveal">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Prime Ribeye">
+
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Prime Wagyu Ribeye</h3>
+                        <p>Grain-fed wagyu, roasted garlic bulb, rosemary butter, truffle fries.</p>
+                        <span class="price">3800 DA</span>
+                    </div>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Citrus Salad">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Market Citrus Salad</h3>
+                        <p>Organic greens, blood orange, goat cheese, candied walnuts, citrus vinaigrette.</p>
+                        <span class="price">1500 DA</span>
+                    </div>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1473093226795-af9932fe5856?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Wild Mushroom Linguine">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Wild Mushroom Linguine</h3>
+                        <p>Handcrafted pasta, foraged forest mushrooms, truffle cream, aged parmesan.</p>
+                        <span class="price">2200 DA</span>
+                    </div>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Grilled Branzino">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Grilled Mediterranean Branzino</h3>
+                        <p>Herb-infused sea bass, lemon-caper butter, roasted seasonal vegetables.</p>
+                        <span class="price">3200 DA</span>
+                    </div>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1541518763669-27fef04b14ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Algerian Couscous">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Gourmet Algerian Couscous</h3>
+                        <p>Slow-roasted lamb, seven-vegetable medley, saffron-scented luxury broth.</p>
+                        <span class="price">2800 DA</span>
+                    </div>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1551248429-40975aa4de74?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Lobster Risotto">
+
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Truffle-Infused Lobster Risotto</h3>
+                        <p>Arborio rice, fresh Atlantic lobster, black truffle shavings, gold leaf.</p>
+                        <span class="price">4500 DA</span>
+                    </div>
+                </div>
+
+            </div>
+            <div class="menu-footer reveal">
+                <a href="menu.html" class="btn btn-outline">View Full Menu</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reserve" class="reserve section-padding">
+        <div class="container">
+            <div class="reserve-wrapper reveal">
+                <div class="reserve-content">
+                    <div class="section-header">
+                        <span class="subtitle">Reservations</span>
+                        <h2>Book Your Experience</h2>
+                        <p>Join us for an evening of luxury. Please fill the form below to secure your table.</p>
+                    </div>
+                    <form id="reservation-form" class="reservation-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" placeholder="zoubir tadj" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+213 654184645" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="tadjerouna.zoubir@gmail.com"
+                                    required>
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Number of Guests</label>
+                                <input type="number" id="guests" name="guests" min="1" max="20" value="2" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="date">Reservation Date</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Reservation Time</label>
+                                <input type="time" id="time" name="time" required>
+                            </div>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="special_request">Special Requests (Optional)</label>
+                            <textarea id="special_request" name="special_request"
+                                placeholder="Birthdays, allergies, or seating preferences..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-confirm" id="submit-btn">
+                            <span class="btn-text">Confirm Reservation <i class="fas fa-calendar-check"></i></span>
+                            <span class="btn-loader hidden"><i class="fas fa-circle-notch fa-spin"></i></span>
+                        </button>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <h2>Visit Us</h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>14 Bd de la Soummam<br>algeria, Oran 31000</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Reservations</h4>
+                                <p>040498336</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>tadjerouna.zoubir@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-hours reveal">
+                    <h2>Opening Hours</h2>
+                    <ul class="hours-list">
+                        <li><span>Sunday - Thursday</span> <span>08:00 - 02:30</span></li>
+                        <li><span>Friday - Saturday</span> <span>17:00 - 02:30</span></li>
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Le Cintra Gourmet Restaurant. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/people/Le-Cintra/100057411109811/" target="_blank"
+                        rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/le_cintra_restaurant/" target="_blank"
+                        rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                </div>
+
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notification Popup -->
+    <div id="notification" class="notification hidden">
+        <div class="notification-content">
+            <div class="notification-icon"></div>
+            <div class="notification-text">
+                <h4 id="notif-title">Success</h4>
+                <p id="notif-message">Your reservation has been confirmed.</p>
+            </div>
+            <button class="notif-close">&times;</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
